@@ -1,0 +1,151 @@
+# MCP Snitch
+
+**Security monitoring and access control for Model Context Protocol (MCP) servers**
+
+MCP Snitch is a macOS application that intercepts and monitors MCP server communications, providing security analysis, access control, and audit logging for AI tool usage.
+
+## Features
+
+### 🔒 Security Monitoring
+- **Real-time interception** of stdio and HTTP MCP transports
+- **AI-powered security analysis** using GPT-3.5 for threat detection
+- **Pattern-based detection** for sensitive data (SSH keys, credentials, system files)
+- **Audit logging** with full request/response history
+
+### 🛡️ GuardRails
+- **Approve/Block mode** - Manual approval for tool calls
+- **Auto-approve trusted tools** - Whitelist safe operations
+- **Trust management** - Per-server trust settings with database storage
+- **Risk assessment** - AI analysis of tool call intentions
+
+### 🌐 Universal MCP Support
+- **Stdio servers** - npx, Docker, local binaries
+- **HTTP servers** - Remote MCP endpoints (GitHub MCP, etc.)
+- **Session management** - Automatic session ID handling
+- **Keychain integration** - Secure API key storage
+
+### 📊 Monitoring
+- **Live message viewer** - See all MCP communications in real-time
+- **Server discovery** - Automatic detection of Claude Desktop & Cursor configs
+- **Protection status** - Visual indicators for monitored servers
+- **Export logs** - Full audit trail for compliance
+
+## Quick Start
+
+### For Users
+
+1. **Download** the latest DMG from [Releases](../../releases)
+2. **Install** MCP Snitch by dragging to Applications
+3. **Launch** and grant necessary permissions
+4. **Protect** your MCP servers from the main interface
+
+### For Developers
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/mcp-snitch.git
+cd mcp-snitch
+
+# Build development version
+./build_dev.sh
+
+# Run the app
+./run.sh
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed setup instructions.
+
+## How It Works
+
+MCP Snitch acts as a transparent proxy between AI applications (Claude Desktop, Cursor) and MCP servers:
+
+```
+Cursor → MCP Snitch Proxy → MCP Server
+                      ↓
+                Security Analysis
+                Audit Logging
+                GuardRails Enforcement
+```
+
+### Stdio Proxy
+- Wraps command-based servers (npx, docker, local binaries)
+- Intercepts stdin/stdout for JSON-RPC analysis
+- Transparent to both client and server
+
+### HTTP Proxy
+- Local HTTP proxy for remote MCP servers
+- Manages session IDs automatically
+- Injects authentication headers from keychain
+
+## Security Analysis
+
+MCP Snitch uses multiple layers of security analysis:
+
+1. **Pattern Detection** - Fast regex-based checks for known threats
+2. **Trust Verification** - Database lookup for trusted servers
+3. **AI Analysis** - GPT-3.5 analysis for complex tool calls
+4. **Response Monitoring** - Scans outputs for sensitive data leaks
+
+### Example Threats Detected
+- File system access to sensitive directories (`/etc`, `/System`)
+- SSH key or credential exposure
+- Unusual API calls or data exfiltration patterns
+- System command execution
+
+## Configuration
+
+### Trusted Servers
+Trust servers to skip approval prompts:
+- Settings → Servers → Trust/Untrust
+
+### GuardRails Modes
+- **Off** - No interception
+- **Approve** - Manual approval for all tool calls
+- **Block** - Automatic blocking with AI analysis
+
+### API Keys
+Store OpenAI API key securely in macOS Keychain:
+- Settings → API Keys → Add Key
+
+## Architecture
+
+```
+MCPSnitch/          # Main macOS app (SwiftUI)
+  ├── Views/        # UI components
+  ├── Models/       # Data models & database
+  └── Managers/     # Business logic
+
+MCPProxy/           # Proxy implementations
+  ├── mcp_proxy.swift            # Stdio proxy
+  ├── mcp_http_proxy.swift       # HTTP proxy
+  └── mcp_security_common.swift  # Shared security logic
+```
+
+## Requirements
+
+- macOS 13.0 or later
+- Xcode 15.0+ (for building from source)
+- OpenAI API key (for AI security analysis)
+
+## License
+
+[License information here]
+
+## Contributing
+
+We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
+## Support
+
+- **Issues** - Report bugs or request features via [GitHub Issues](../../issues)
+- **Discussions** - Ask questions in [GitHub Discussions](../../discussions)
+
+## Acknowledgments
+
+Built with:
+- Swift & SwiftUI
+- SQLite for trust database
+
+---
+
+**⚠️ Security Note:** MCP Snitch is a security monitoring tool. Always review audit logs and understand what permissions you grant to MCP servers.
