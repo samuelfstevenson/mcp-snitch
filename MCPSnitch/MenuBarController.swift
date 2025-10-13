@@ -1294,12 +1294,6 @@ struct APIKeysInlineView: View {
             return true
         }
         
-        // Also check the exact token from your config
-        if value == "REDACTED_TOKEN" {
-            print("DEBUG: Detected YOUR EXACT GitHub token!")
-            return true
-        }
-        
         // Check if key name suggests it's an API key or token
         let keyIndicators = ["key", "token", "secret", "password", "auth", "api", "credential", "access"]
         let lowercaseKey = key.lowercased()

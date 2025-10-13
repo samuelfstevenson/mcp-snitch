@@ -79,11 +79,11 @@ MCP Snitch is a macOS application that intercepts and monitors MCP server commun
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/mcp-snitch.git
+git clone https://github.com/Adversis/mcp-snitch.git
 cd mcp-snitch
 
 # Build development version
-./build_dev.sh
+./build.sh
 
 # Run the app
 ./run.sh
@@ -202,4 +202,4 @@ Built with:
 
 ---
 
-Copyright © 2024 Adversis, LLC. Licensed under GPL-3.0 or Commercial License.
+Copyright © 2025 Adversis, LLC. Licensed under GPL-3.0 or Commercial License.
