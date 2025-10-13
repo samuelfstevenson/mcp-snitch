@@ -102,10 +102,7 @@ By submitting contributions to MCP Snitch, you agree to:
 2. Grant Adversis, LLC the right to relicense your contributions under commercial terms for dual-licensing purposes
 3. Certify that you have the right to submit the contributions under these terms
 
-This dual-licensing model allows us to:
-- Keep the project open source and free for the community
-- Fund continued development through commercial licensing
-- Provide enterprise support and custom features
+This dual-licensing model allows the project to remain open source and free for the community while providing commercial licensing options for proprietary use cases.
 
 Your contributions help make MCP Snitch better for everyone!
 

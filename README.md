@@ -138,7 +138,6 @@ This project is available under a dual-license model:
 
 - **Open Source**: Free use under GPL-3.0 for open source projects and personal use
 - **Commercial**: Avoid GPL obligations for proprietary/commercial software
-- Funds continued development and security updates
 
 For commercial licensing inquiries, please contact licensing@adversis.io
 
