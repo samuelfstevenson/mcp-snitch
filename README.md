@@ -4,6 +4,24 @@
 
 MCP Snitch is a macOS application that intercepts and monitors MCP server communications, providing security analysis, access control, and audit logging for AI tool usage.
 
+## Screenshots
+
+### Server Management
+![Trusted MCP Servers](images/SCR-20251013-hqsz.png)
+*View and manage trusted MCP servers with automatic discovery of Claude Desktop and Cursor configurations*
+
+### Automatic Server Discovery
+![Scan Complete](images/SCR-20251013-hqvr.png)
+*Automatically scan and discover MCP servers from your AI tool configurations*
+
+### Tool Approval System
+![Tool Approval Required](images/SCR-20251013-hwxb.png)
+*Approve or block new tool calls with granular control - once, always, or never*
+
+### Security Blocked Request
+![Request Blocked](images/SCR-20251013-hxcz.png)
+*MCP Snitch blocks suspicious requests and provides clear feedback*
+
 ## Features
 
 ### 🔒 Security Monitoring
@@ -12,17 +30,35 @@ MCP Snitch is a macOS application that intercepts and monitors MCP server commun
 - **Pattern-based detection** for sensitive data (SSH keys, credentials, system files)
 - **Audit logging** with full request/response history
 
+![Audit Log](images/SCR-20251013-hrja.png)
+*Comprehensive audit log showing all MCP tool calls with risk assessment and filtering*
+
 ### 🛡️ GuardRails
 - **Approve/Block mode** - Manual approval for tool calls
 - **Auto-approve trusted tools** - Whitelist safe operations
 - **Trust management** - Per-server trust settings with database storage
 - **Risk assessment** - AI analysis of tool call intentions
 
+![GuardRails Configuration](images/SCR-20251013-hqyx.png)
+*Configure security policies including tool control modes and threat detection*
+
+![AI Analysis Settings](images/SCR-20251013-hrbn.png)
+*Enable AI-powered security analysis with Claude or OpenAI*
+
+![Custom Security Prompts](images/SCR-20251013-hrds.png)
+*Customize the AI security analysis prompt for your specific needs*
+
+![Whitelisted Tools](images/SCR-20251013-hrlj.png)
+*Manage whitelisted and blacklisted tools for automated control*
+
 ### 🌐 Universal MCP Support
 - **Stdio servers** - npx, Docker, local binaries
 - **HTTP servers** - Remote MCP endpoints (GitHub MCP, etc.)
 - **Session management** - Automatic session ID handling
 - **Keychain integration** - Secure API key storage
+
+![API Keys Management](images/SCR-20251013-hrsg.png)
+*Protect API keys by moving them to macOS Keychain for secure storage*
 
 ### 📊 Monitoring
 - **Live message viewer** - See all MCP communications in real-time
