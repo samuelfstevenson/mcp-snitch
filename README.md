@@ -127,9 +127,26 @@ MCPProxy/           # Proxy implementations
 - Xcode 15.0+ (for building from source)
 - OpenAI API key (for AI security analysis)
 
-## License
+## Licensing
 
-[License information here]
+This project is available under a dual-license model:
+
+- **Open Source License**: GNU General Public License v3.0 (GPL-3.0) - See [LICENSE](LICENSE) file
+- **Commercial License**: For proprietary use without GPL obligations - Contact licensing@adversis.io
+
+### Why Dual Licensing?
+
+- **Open Source**: Free use under GPL-3.0 for open source projects and personal use
+- **Commercial**: Avoid GPL obligations for proprietary/commercial software
+- Funds continued development and security updates
+
+For commercial licensing inquiries, please contact licensing@adversis.io
+
+## ⚠️ DISCLAIMER
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+**SECURITY NOTICE**: This tool is designed for authorized security monitoring only. Users are responsible for complying with all applicable laws and regulations. Unauthorized use of this tool may result in criminal and/or civil penalties. Always ensure you have proper authorization before monitoring any systems or applications.
 
 ## Contributing
 
@@ -145,7 +162,9 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 Built with:
 - Swift & SwiftUI
 - SQLite for trust database
+- OpenAI GPT-3.5 for security analysis
+- Model Context Protocol specification
 
 ---
 
-**⚠️ Security Note:** MCP Snitch is a security monitoring tool. Always review audit logs and understand what permissions you grant to MCP servers.
+Copyright © 2024 Adversis, LLC. Licensed under GPL-3.0 or Commercial License.

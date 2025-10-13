@@ -94,9 +94,20 @@ This creates a notarized DMG in the `releases/` directory.
 
 If you discover a security vulnerability, please email security@example.com instead of using the issue tracker.
 
-## License
+## Contributor License Agreement
 
-By contributing to MCP Snitch, you agree that your contributions will be licensed under the same license as the project (see LICENSE file).
+By submitting contributions to MCP Snitch, you agree to:
+
+1. License your contributions under the GNU General Public License v3.0 (GPL-3.0)
+2. Grant Adversis, LLC the right to relicense your contributions under commercial terms for dual-licensing purposes
+3. Certify that you have the right to submit the contributions under these terms
+
+This dual-licensing model allows us to:
+- Keep the project open source and free for the community
+- Fund continued development through commercial licensing
+- Provide enterprise support and custom features
+
+Your contributions help make MCP Snitch better for everyone!
 
 ## Questions?
 
