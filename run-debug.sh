@@ -41,12 +41,12 @@ if [ ${PIPESTATUS[0]} -eq 0 ]; then
     else
         echo "Warning: Could not find app Resources directory!"
     fi
-    
+
     echo "Launching app with console output..."
-    
+
     # Run the app directly (not through 'open') to capture stdout/stderr
     APP_PATH="~/Library/Developer/Xcode/DerivedData/MCPSnitch-*/Build/Products/Debug/MCPSnitch.app/Contents/MacOS/MCPSnitch"
-    
+
     # Find the actual path
     APP_PATH=$(ls -d ~/Library/Developer/Xcode/DerivedData/MCPSnitch-*/Build/Products/Debug/MCPSnitch.app/Contents/MacOS/MCPSnitch 2>/dev/null | head -1)
     
